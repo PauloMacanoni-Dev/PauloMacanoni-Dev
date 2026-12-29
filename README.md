@@ -22,6 +22,5 @@ Profissional em transição e consolidação na área de Tecnologia, unindo expe
 ### 📌 Projetos & Estudos Aplicados
 - **Sistemas de Agendamento e Delivery (Implantação & Suporte):** Configuração de bancos em nuvem, fluxos automatizados de atendimento via WhatsApp e manuais operacionais para usuários finais.
 - **Documentação e Troubleshooting:** Estudos práticos de resolução de incidentes, consultas SQL para diagnóstico e automação de rotinas.!--
-**PauloMacanoni-Dev/PauloMacanoni-Dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 
